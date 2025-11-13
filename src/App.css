@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+main {
+  background: #f5f6fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100vh;
+}
+
+.main-wrapper {
+  width: 850px;
+  height: 380px;
+  border: 1px solid #e0e0e0;
+  border-radius: 25px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  overflow: hidden;
+}
+
+/* CONTENEDORES */
+.simple-container {
+  width: 50%;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-container {
+  background: #f1f1f1;
+  color: black;
+}
+
+.token-container {
+  background: #ffffff;
+  color: #333;
+  border-left: 1px solid #e5e7eb;
+}
+
+/* CONTENIDO INTERNO */
+.content {
+  text-align: center;
+  width: 100%;
+  max-width: 320px;
+}
+
+.content h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.content p {
+  margin-bottom: 1.2rem;
+  font-size: 0.95rem;
+}
+
+.email {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.session-text {
+  font-size: 0.9rem;
+  color: #131313;
+}
+
+/* BOTONES */
+.login-btn,
+.logout-btn {
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.4rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.logout-btn {
+  background-color: #ef4444;
+}
+
+.login-btn:hover {
+  background-color: #3730a3;
+}
+
+.logout-btn:hover {
+  background-color: #dc2626;
+}
+
+/* TOKEN INFO */
+.token-container h2 {
+  margin-bottom: 1rem;
+}
+
+.label {
+  font-weight: 600;
+  margin-right: 0.5rem;
+}
+
+textarea {
+  width: 100%;
+  height: 100px;
+  font-size: 0.85rem;
+  font-family: monospace;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 0.5rem;
+  resize: none;
+  margin-bottom: 1rem;
+  background-color: #f9fafb;
+}
+
+.status-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.status {
+  font-weight: 600;
+}
+
+.status.valid {
+  color: #16a34a;
+}
+
+.status.invalid {
+  color: #dc2626;
+}
+
+.status.unknown {
+  color: #6b7280;
+}
+
+.no-token {
+  color: #6b7280;
+  font-style: italic;
+}
