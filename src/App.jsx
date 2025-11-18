@@ -8,7 +8,7 @@ function App() {
   const [user, setUser] = useState(null)
   const [token, setToken] = useState(localStorage.getItem("authToken") || null)
   const [tokenStatus, setTokenStatus] = useState(null)
-  const API_URL = "http://ec2-13-217-71-142.compute-1.amazonaws.com:8081"
+  const API_URL = "https://auth.grupoldap.com.ar"
 
   /* 
     Esta función permite verificar que el token siga siendo válido. Para esto se consulta con el endpoint /v1/auth/validate que puede retornar 

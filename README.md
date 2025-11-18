@@ -48,7 +48,7 @@ Se importan las dependencias de React, Toastify para notificaciones y `jwt-decod
 const [user, setUser] = useState(null)
 const [token, setToken] = useState(localStorage.getItem("authToken") || null)
 const [tokenStatus, setTokenStatus] = useState(null)
-const API_URL = "http://ec2-13-217-71-142.compute-1.amazonaws.com:8081"
+const API_URL = "https://auth.grupoldap.com.ar"
 ```
 
 - `user`: almacena los datos decodificados del JWT.  
